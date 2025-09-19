@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポモドーロ・タイマー</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="center-wrapper">
+    <div class="widget">
+      <h1>ポモドーロ・タイマー</h1>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="controls">
+        <button onclick="startPomodoro()">開始</button>
+        <button onclick="resetPomodoro()">リセット</button>
+      </div>
+      <div class="log-section">
+        <h2>完了したポモドーロ</h2>
+        <ul id="pomodoroLog"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
