@@ -8,16 +8,18 @@
 </head>
 <body>
   <div class="center-wrapper">
+    <span class="visually-hidden">中央配置ラッパー</span>
     <div class="widget">
-      <h1>ポモドーロ・タイマー</h1>
-      <div class="timer-display" id="timerDisplay">25:00</div>
+      <span class="visually-hidden">ポモドーロ・タイマーウィジェット</span>
+      <h1>ポモドーロ・タイマー<span class="visually-hidden">アプリのタイトル</span></h1>
+      <div class="timer-display" id="timerDisplay">25:00<span class="visually-hidden">タイマー表示</span></div>
       <div class="controls">
-        <button onclick="startPomodoro()">開始</button>
-        <button onclick="resetPomodoro()">リセット</button>
+        <button onclick="startPomodoro()">開始<span class="visually-hidden">タイマーを開始</span></button>
+        <button onclick="resetPomodoro()">リセット<span class="visually-hidden">タイマーをリセット</span></button>
       </div>
       <div class="log-section">
-        <h2>完了したポモドーロ</h2>
-        <ul id="pomodoroLog"></ul>
+        <h2>完了したポモドーロ<span class="visually-hidden">完了セクションの見出し</span></h2>
+        <ul id="pomodoroLog"><span class="visually-hidden">ポモドーロの完了リスト</span></ul>
       </div>
     </div>
   </div>
